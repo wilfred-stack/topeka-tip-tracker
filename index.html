@@ -417,5 +417,5 @@ try{S=JSON.parse(localStorage.getItem(KEY))}catch{}if(!S?.projects)seed();
 $('#role').innerHTML=Object.entries(ROLES).map(([k,r])=>`<option value="${k}"${k===S.role?' selected':''}>${r.n}</option>`).join('');
 $('#role').onchange=e=>{S.role=e.target.value;draft=null;cur=null;render();say('Now viewing as '+ROLES[S.role].n)};
 $('#skip').onclick=e=>{e.preventDefault();$('#main').focus()};
-addEventListener('hashchange',()=>{if(location.hash==='#tour')return tour(0);if(render())return;scrollTo(0,0);$('#main').focus({preventScroll:true})});if(location.hash==='#tour')tour(0);else render();window.__t={arcgis,LY,runTests,timeScreens,mapPNG,classify,docx,shapefile,readShapes,near,HWY,longCSV,get T(){return T},get S(){return S}};
+addEventListener('hashchange',()=>{if(location.hash==='#tour')return tour(0);if(render())return;scrollTo(0,0);$('#main').focus({preventScroll:true})});{const h=location.hash.slice(1);if(W[h]&&!ROLES[S.role].v.includes(h)){S.role='mtpo';$('#role').value='mtpo'}}if(location.hash==='#tour')tour(0);else render();window.__t={arcgis,LY,runTests,timeScreens,mapPNG,classify,docx,shapefile,readShapes,near,HWY,longCSV,get T(){return T},get S(){return S}};
 }</script></body></html>
